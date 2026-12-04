@@ -96,7 +96,7 @@ Rocker tidyverse R v4.4 image, built by Aleks. Note: DESeq2 installs successfull
 
 Apptainer/Singularity image of our Docker image `dockrstudio_4.2.0`. Note: DESeq2 cannot be installed in the image due to missing `zlib.h`:
 
-- `/research/lab_ccri_bicu/public/apptainer_images/ccribioinf_dockrstudio_4.2.0-v1.sif`
+- `/research/lab_ccri_bicu/public/images/apptainer_images/ccribioinf_dockrstudio_4.2.0-v1.sif`
 
 ## Extended information
 
