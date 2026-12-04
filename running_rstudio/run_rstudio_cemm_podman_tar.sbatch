@@ -23,7 +23,7 @@ workdir="$(pwd -P)"
 R_VERSION="4.4.2"
 IMAGE_NAME="r_4.4.2_tidyverse_jdk"
 IMAGE_TAG="20261027"
-RSTUDIO_IMAGE_TAR="/research/lab_ccri_bicu/public/docker_images/${IMAGE_NAME}-${IMAGE_TAG}.tar"
+RSTUDIO_IMAGE_TAR="/research/lab_ccri_bicu/public/images/docker_images/${IMAGE_NAME}-${IMAGE_TAG}.tar"
 
 # Other common SLURM variables https://docs.hpc.shef.ac.uk/en/latest/referenceinfo/scheduler/SLURM/SLURM-environment-variables.html#gsc.tab=0
 echo "======================"

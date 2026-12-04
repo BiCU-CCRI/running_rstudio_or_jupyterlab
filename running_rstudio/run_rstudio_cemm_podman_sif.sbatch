@@ -22,7 +22,7 @@ workdir="$(pwd -P)"
 
 R_VERSION="4.4.1"
 IMAGE_NAME="tidyverse-4.4-jdk"
-RSTUDIO_IMAGE_SIF="/research/lab_ccri_bicu/public/apptainer_images/${IMAGE_NAME}.sif"
+RSTUDIO_IMAGE_SIF="/research/lab_ccri_bicu/public/images/apptainer_images/${IMAGE_NAME}.sif"
 
 # Other common SLURM variables https://docs.hpc.shef.ac.uk/en/latest/referenceinfo/scheduler/SLURM/SLURM-environment-variables.html#gsc.tab=0
 echo "======================"
